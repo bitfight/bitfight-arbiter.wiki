@@ -1,5 +1,5 @@
 ## Overview
-The arbiter is just a daemon that listens on a part of your choice. To chat with it just open up a TCP connection and start issuing commands as discussed below.
+The arbiter is just a daemon that listens on a port of your choice. To chat with it just open up a TCP connection and start issuing commands as discussed below.
 
 ## Phases of Communication
 There are a few main phases when operating against a bitfight arbiter. They are fully documented below.
