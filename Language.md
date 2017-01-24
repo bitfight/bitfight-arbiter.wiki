@@ -1,0 +1,1 @@
+Like anything that is fun, it has a custom language.
