@@ -60,3 +60,10 @@ If you are done, you can disconnect. Just issue the quit command. Or, you can ju
 > `QUIT`
 
 The system will then immediately close the socket. You can issue this command at any time.
+
+### Error
+If you issue a command it doesn't understand or is invalid or no longer valid. It'll let you know an error occurred and give you a written explanation in english.
+
+`<error-response> ::= "ERROR " <reason-code> <reason> <EOL>`
+
+> `ERROR 42 The bot you tried to fight is no longer connected`
