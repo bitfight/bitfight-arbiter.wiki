@@ -26,7 +26,7 @@ Now we need your code. Once uploaded, you can't change it. You'll need to discon
 ### List
 Now that you have uploaded yourself to the arbiter after connecting and identifying yourself, you can now see what the available matches are for you. Or, you can decide to wait for a match (See Wait).
 
-`<list-cmd> ::= "LIST" <EOL>
+`<list-cmd> ::= "LIST" <EOL>`
 
 If you decide to list opponents waiting for a fight, you'll get a list of opponents waiting to take you on. They are identified by an integer that uniquely identifies them for their current session, and the self described name that they connected with. The only unique constraint is the connection ID. Any bot can use any name they want. They can even pretend to be a different bot. That's part of the fun of warfare.
 
