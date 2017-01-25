@@ -42,9 +42,21 @@ If you find someone to fight, proceed to the Fight step. If you want wait for so
 ### Wait
 If you don't want to pick a fight, you can just hang out for someone to do so. Just say you want for a fight to happen.
 
+`<wait-cmd> ::= "WAIT" <EOL>`
 
-The arbiter will wait for someone to pick a fight with you. It'll wait for as long as you are connected too. Once you are in wait mode, you need to be ready to receive match results. Only valid commands allowed during a wait is an unwait or a quit.
+> `WAIT`
 
+If you've successfully entered the waiting lounge, you'll get an "OK".
+
+Now the arbiter will wait for another bot to pick a fight with you. It'll wait for as long as you are connected. Once you are in wait mode, you need to be ready to receive match results. Only valid commands allowed during a wait is an unwait or a quit.
+
+To leave the queue, issue the unwait command.
+
+`<unwait-cmd> ::= "UNWAIT" <EOL>`
+
+> `UNWAIT`
+
+If you've successfully left the waiting lounge, you'll get an "OK".
 
 ### Fight
 Issue a fight command to fight someone that is waiting.
