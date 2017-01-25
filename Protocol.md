@@ -4,6 +4,9 @@ The arbiter is just a daemon that listens on a port of your choice. To chat with
 ## Phases of Communication
 There are a few main phases when operating against a bitfight arbiter. They are fully documented below.
 
+Flow of the commands is as follows:
+![Diagram of Flow](http://i.imgur.com/JT7BOxR.png)
+
 ### Connect
 Connect to the arbiter service via IP/Hostname on the standard port. Just say hello to the arbiter and tell it your name.
 
